@@ -1,5 +1,5 @@
 <?php
-$page = $_GET ['page'] ?? 'home';
+$page = $_GET['page'] ?? 'home';
 $title = strtoupper($page);
 
 include __DIR__ . '/includes/header.php';
